@@ -1,5 +1,6 @@
 ## Github packages
-The package that is pushed to the [Github Maven repository](https://github.com/husnjak/IGDB-API-JVM/packages) can be downloaded via Gradle.
+The package that is pushed to the [Github Maven repository](https://github.com/husnjak/IGDB-API-JVM/packages) can be downloaded via Gradle.  
+It requires a login that consists of you username and a [personal access token](https://github.com/settings/tokens) with the `read:packages` scope.
 
 ``` kotlin
 repositories {
