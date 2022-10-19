@@ -1,7 +1,7 @@
 ## Github packages
 The package that is pushed to the [Github Maven repository](https://github.com/husnjak/IGDB-API-JVM/packages) can be downloaded via Gradle.
 
-``` groovy
+``` kotlin
 repositories {
     mavenCentral()
     maven {
