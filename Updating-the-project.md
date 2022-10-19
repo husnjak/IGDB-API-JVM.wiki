@@ -17,3 +17,4 @@ The new release will take up to 2h to be synced to [MavenCentral](https://centra
 * [Working with GPG keys and Sonatype](https://central.sonatype.org/publish/requirements/gpg/)
 * [Publishing with Gradle](https://central.sonatype.org/publish/publish-gradle/)
 * TODO - Look into the [gradle-nexus](https://github.com/gradle-nexus/publish-plugin/) plugin.
+* [Jitpack](https://jitpack.io/#husnjak/IGDB-API-JVM)
